@@ -45,6 +45,7 @@ Notes will be added topic by topic.
 - [030: Message Batches and the Files API: Bulk Workloads and Reusable Inputs](lessons/030-batch-processing-and-files-api.md)
 - [031: Evaluating Agents: Outcomes, Trajectories, Non-Determinism, and Reliability](lessons/031-evaluating-agents-trajectories-and-reliability.md)
 - [032: Architecture Case Studies: A Decision Framework for Choosing Patterns Under Constraints](lessons/032-architecture-case-studies-and-decision-framework.md)
+- [033: Output Reliability: Reducing Hallucinations, Validating Structured Output, and Handling Refusals](lessons/033-hallucination-mitigation-and-output-validation.md)
 
 ## Contributing
 
