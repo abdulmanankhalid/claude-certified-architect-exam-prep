@@ -47,6 +47,7 @@ Notes will be added topic by topic.
 - [032: Architecture Case Studies: A Decision Framework for Choosing Patterns Under Constraints](lessons/032-architecture-case-studies-and-decision-framework.md)
 - [033: Output Reliability: Reducing Hallucinations, Validating Structured Output, and Handling Refusals](lessons/033-hallucination-mitigation-and-output-validation.md)
 - [034: Advanced Prompt Caching: Breakpoint Placement, Invalidation, Break-Even, and Agent Strategies](lessons/034-advanced-prompt-caching-strategies.md)
+- [035: Securing Agent Execution: Sandboxing, Credential Isolation, and Blast-Radius Control](lessons/035-securing-agent-execution-sandboxing-and-credentials.md)
 
 ## Contributing
 
