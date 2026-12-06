@@ -49,6 +49,7 @@ Notes will be added topic by topic.
 - [034: Advanced Prompt Caching: Breakpoint Placement, Invalidation, Break-Even, and Agent Strategies](lessons/034-advanced-prompt-caching-strategies.md)
 - [035: Securing Agent Execution: Sandboxing, Credential Isolation, and Blast-Radius Control](lessons/035-securing-agent-execution-sandboxing-and-credentials.md)
 - [036: Cost Governance in Production: Budgets, Loop Limits, Usage Attribution, and Runaway Protection](lessons/036-cost-governance-budgets-and-usage-attribution.md)
+- [037: Multi-Tenant Architecture: Isolating Customers, Data, Prompts, and Limits in a Shared Claude App](lessons/037-multi-tenant-architecture.md)
 
 ## Contributing
 
