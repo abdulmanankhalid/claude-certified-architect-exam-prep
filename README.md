@@ -51,6 +51,7 @@ Notes will be added topic by topic.
 - [036: Cost Governance in Production: Budgets, Loop Limits, Usage Attribution, and Runaway Protection](lessons/036-cost-governance-budgets-and-usage-attribution.md)
 - [037: Multi-Tenant Architecture: Isolating Customers, Data, Prompts, and Limits in a Shared Claude App](lessons/037-multi-tenant-architecture.md)
 - [038: Agent Failure Handling: Tool Errors, Idempotency, Partial Failure, and Recovery](lessons/038-agent-failure-handling-and-recovery.md)
+- [039: Prompt Management in Production: Versioning, Regression Testing, and Safe Rollout](lessons/039-prompt-management-versioning-and-rollout.md)
 
 ## Contributing
 
