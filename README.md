@@ -52,6 +52,7 @@ Notes will be added topic by topic.
 - [037: Multi-Tenant Architecture: Isolating Customers, Data, Prompts, and Limits in a Shared Claude App](lessons/037-multi-tenant-architecture.md)
 - [038: Agent Failure Handling: Tool Errors, Idempotency, Partial Failure, and Recovery](lessons/038-agent-failure-handling-and-recovery.md)
 - [039: Prompt Management in Production: Versioning, Regression Testing, and Safe Rollout](lessons/039-prompt-management-versioning-and-rollout.md)
+- [040: Privacy and PII Handling: Data Minimization, Redaction, Retention, and Audit Trails](lessons/040-privacy-pii-handling-and-data-minimization.md)
 
 ## Contributing
 
