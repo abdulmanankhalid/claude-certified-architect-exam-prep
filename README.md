@@ -54,6 +54,7 @@ Notes will be added topic by topic.
 - [039: Prompt Management in Production: Versioning, Regression Testing, and Safe Rollout](lessons/039-prompt-management-versioning-and-rollout.md)
 - [040: Privacy and PII Handling: Data Minimization, Redaction, Retention, and Audit Trails](lessons/040-privacy-pii-handling-and-data-minimization.md)
 - [041: LLM-as-Judge in Depth: Rubrics, Bias, Calibration, and Judge Monitoring](lessons/041-llm-as-judge-calibration-and-bias.md)
+- [042: Red Teaming Claude Applications: Adversarial Testing, Attack Suites, and Layered Mitigation](lessons/042-red-teaming-and-adversarial-testing.md)
 
 ## Contributing
 
