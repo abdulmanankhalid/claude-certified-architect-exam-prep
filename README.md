@@ -55,6 +55,7 @@ Notes will be added topic by topic.
 - [040: Privacy and PII Handling: Data Minimization, Redaction, Retention, and Audit Trails](lessons/040-privacy-pii-handling-and-data-minimization.md)
 - [041: LLM-as-Judge in Depth: Rubrics, Bias, Calibration, and Judge Monitoring](lessons/041-llm-as-judge-calibration-and-bias.md)
 - [042: Red Teaming Claude Applications: Adversarial Testing, Attack Suites, and Layered Mitigation](lessons/042-red-teaming-and-adversarial-testing.md)
+- [043: Classification and Extraction Pipelines: Labels, Confidence, Thresholds, and Human Fallback](lessons/043-classification-and-extraction-pipelines.md)
 
 ## Contributing
 
