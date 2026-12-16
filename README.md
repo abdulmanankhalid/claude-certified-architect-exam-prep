@@ -58,6 +58,7 @@ Notes will be added topic by topic.
 - [043: Classification and Extraction Pipelines: Labels, Confidence, Thresholds, and Human Fallback](lessons/043-classification-and-extraction-pipelines.md)
 - [044: Long-Document Processing: Chunking, Map-Reduce, and Hierarchical Summarization](lessons/044-long-document-processing-chunking-and-map-reduce.md)
 - [045: Conversational Agents: Session Design, Persona Control, and Escalation to Humans](lessons/045-conversational-agents-sessions-and-escalation.md)
+- [046: Production Feedback Loops: Turning User Signals and Failures into Evals and Improvements](lessons/046-production-feedback-loops-and-continuous-improvement.md)
 
 ## Contributing
 
