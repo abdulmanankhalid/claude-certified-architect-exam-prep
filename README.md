@@ -60,6 +60,7 @@ Notes will be added topic by topic.
 - [045: Conversational Agents: Session Design, Persona Control, and Escalation to Humans](lessons/045-conversational-agents-sessions-and-escalation.md)
 - [046: Production Feedback Loops: Turning User Signals and Failures into Evals and Improvements](lessons/046-production-feedback-loops-and-continuous-improvement.md)
 - [047: Context Engineering for Agents: Just-in-Time Retrieval, Tool-Result Clearing, and Progressive Disclosure](lessons/047-context-engineering-for-agents.md)
+- [048: Long-Running Agents: Multi-Session Harnesses, Progress Files, and Verified Completion](lessons/048-long-running-agents-and-multi-session-harnesses.md)
 
 ## Contributing
 
