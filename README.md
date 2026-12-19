@@ -62,6 +62,7 @@ Notes will be added topic by topic.
 - [047: Context Engineering for Agents: Just-in-Time Retrieval, Tool-Result Clearing, and Progressive Disclosure](lessons/047-context-engineering-for-agents.md)
 - [048: Long-Running Agents: Multi-Session Harnesses, Progress Files, and Verified Completion](lessons/048-long-running-agents-and-multi-session-harnesses.md)
 - [049: Programmatic Tool Calling: Letting Claude Orchestrate Tools with Code](lessons/049-programmatic-tool-calling-and-code-orchestration.md)
+- [050: Claude Code at Team Scale: Plugins, Shared Config, Managed Policy, and Rollout](lessons/050-claude-code-team-rollout-plugins-and-managed-settings.md)
 
 ## Contributing
 
