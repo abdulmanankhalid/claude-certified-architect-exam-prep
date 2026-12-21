@@ -64,6 +64,7 @@ Notes will be added topic by topic.
 - [049: Programmatic Tool Calling: Letting Claude Orchestrate Tools with Code](lessons/049-programmatic-tool-calling-and-code-orchestration.md)
 - [050: Claude Code at Team Scale: Plugins, Shared Config, Managed Policy, and Rollout](lessons/050-claude-code-team-rollout-plugins-and-managed-settings.md)
 - [051: Capacity Planning: Token Counting, Rate-Limit Math, and Throughput Design](lessons/051-capacity-planning-token-counting-and-throughput.md)
+- [052: Testing Tools and Agent Code Deterministically: Mocks, Record/Replay, and Fault Injection](lessons/052-testing-tools-and-agents-with-mocks-and-replay.md)
 
 ## Contributing
 
