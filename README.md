@@ -65,6 +65,7 @@ Notes will be added topic by topic.
 - [050: Claude Code at Team Scale: Plugins, Shared Config, Managed Policy, and Rollout](lessons/050-claude-code-team-rollout-plugins-and-managed-settings.md)
 - [051: Capacity Planning: Token Counting, Rate-Limit Math, and Throughput Design](lessons/051-capacity-planning-token-counting-and-throughput.md)
 - [052: Testing Tools and Agent Code Deterministically: Mocks, Record/Replay, and Fault Injection](lessons/052-testing-tools-and-agents-with-mocks-and-replay.md)
+- [053: System Prompts for Agents: Instruction Layers, Tool Policy, and Stop Conditions](lessons/053-system-prompts-for-agents-instructions-and-tool-policy.md)
 
 ## Contributing
 
