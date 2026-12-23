@@ -66,6 +66,7 @@ Notes will be added topic by topic.
 - [051: Capacity Planning: Token Counting, Rate-Limit Math, and Throughput Design](lessons/051-capacity-planning-token-counting-and-throughput.md)
 - [052: Testing Tools and Agent Code Deterministically: Mocks, Record/Replay, and Fault Injection](lessons/052-testing-tools-and-agents-with-mocks-and-replay.md)
 - [053: System Prompts for Agents: Instruction Layers, Tool Policy, and Stop Conditions](lessons/053-system-prompts-for-agents-instructions-and-tool-policy.md)
+- [054: Sampling Controls, Determinism, and Stop Reasons: temperature, max_tokens, stop_sequences](lessons/054-sampling-controls-determinism-and-stop-reasons.md)
 
 ## Contributing
 
