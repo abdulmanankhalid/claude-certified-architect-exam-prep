@@ -68,6 +68,7 @@ Notes will be added topic by topic.
 - [053: System Prompts for Agents: Instruction Layers, Tool Policy, and Stop Conditions](lessons/053-system-prompts-for-agents-instructions-and-tool-policy.md)
 - [054: Sampling Controls, Determinism, and Stop Reasons: temperature, max_tokens, stop_sequences](lessons/054-sampling-controls-determinism-and-stop-reasons.md)
 - [055: Claude Code Hooks in Depth: Lifecycle Events, Decision Output, and Quality Gates](lessons/055-claude-code-hooks-in-depth-quality-gates.md)
+- [056: Designing Agent Skills: SKILL.md, Progressive Disclosure, and Skills vs. CLAUDE.md, Subagents, and MCP](lessons/056-designing-agent-skills-progressive-disclosure.md)
 
 ## Contributing
 
