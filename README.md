@@ -70,6 +70,7 @@ Notes will be added topic by topic.
 - [055: Claude Code Hooks in Depth: Lifecycle Events, Decision Output, and Quality Gates](lessons/055-claude-code-hooks-in-depth-quality-gates.md)
 - [056: Designing Agent Skills: SKILL.md, Progressive Disclosure, and Skills vs. CLAUDE.md, Subagents, and MCP](lessons/056-designing-agent-skills-progressive-disclosure.md)
 - [057: Advanced Retrieval: Hybrid Search, Reranking, Contextual Chunks, and Agentic Search](lessons/057-advanced-retrieval-hybrid-search-reranking-and-contextual-chunks.md)
+- [058: Model Routing and Cascades: Sending Each Request to the Right Model](lessons/058-model-routing-and-cascades.md)
 
 ## Contributing
 
