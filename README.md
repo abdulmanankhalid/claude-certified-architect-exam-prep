@@ -73,6 +73,7 @@ Notes will be added topic by topic.
 - [058: Model Routing and Cascades: Sending Each Request to the Right Model](lessons/058-model-routing-and-cascades.md)
 - [059: The Customization Ladder: Prompting, RAG, Tools, and Fine-Tuning](lessons/059-customization-ladder-prompting-rag-tools-and-fine-tuning.md)
 - [060: Incident Response for Claude Applications: Detection, Kill Switches, Mitigation, and Postmortems](lessons/060-incident-response-and-operational-runbooks.md)
+- [061: Multilingual Applications: Language Handling, Token Cost, Evaluation, and Localization](lessons/061-multilingual-and-localization.md)
 
 ## Contributing
 
